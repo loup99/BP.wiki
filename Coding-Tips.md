@@ -1,5 +1,3 @@
-# List of Various Tips and Tricks for writing code
-
 ## Vassal Contracts
 To add contracts, you will need to change the following files:
 * common/character_interactions/00_modify_vassal_contract.txt
