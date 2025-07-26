@@ -1,0 +1,1 @@
+* Update version number in mod descriptor and in WtWSMS general localization
